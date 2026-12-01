@@ -145,7 +145,8 @@
                         FontSize="14"
                         HeightRequest="30"
                         Text="Sign In"
-                        TextColor="#10B981"/>
+                        TextColor="#10B981"
+                        Command="{Binding GoToSignInCommand}"/>
                 </HorizontalStackLayout>
 
             </VerticalStackLayout>

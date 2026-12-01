@@ -13,17 +13,17 @@ namespace MaorMauiProject.ViewModels
         [ObservableProperty]
         private string? _firstName;
         private INavigation _navigation;
-        public ICommand GoToSignUpCommand { get; }
+        public ICommand GoToSignInCommand { get; }
 
         public SignUpViewModel(INavigation navigation)
         {
             _navigation = navigation;
-            GoToSignUpCommand = new Command(GoToSignUp);
+            GoToSignInCommand = new Command(GoToSignIn);
 
         }
-        private async void GoToSignUp()
+        private async void GoToSignIn()
         {
-            await _navigation.PushAsync(new SignUpView());
+            await _navigation.PushAsync(new SignInNew());
 
         }
     }
