@@ -61,7 +61,7 @@
                             TextColor="#4B5563"/>
                         <Border Stroke="#D1D5DB" StrokeShape="RoundRectangle 8">
                             <Entry Placeholder="Rabbeinu"
-                                   
+                                   ></Entry>
                         </Border>
                     </VerticalStackLayout>
                 </Grid>
