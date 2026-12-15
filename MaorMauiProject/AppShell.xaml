@@ -3,8 +3,37 @@
     x:Class="MaorMauiProject.AppShell"
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-    xmlns:local="clr-namespace:MaorMauiProject"
+    xmlns:local="clr-namespace:MaorMauiProject.Views"
     Title="MaorMauiProject">
+
+
+    <Shell.TitleView>
+        <HorizontalStackLayout>
+        
+        <!--IsAdmin Option-->
+        <Button
+            Margin="0,5,5,5"
+            BackgroundColor="Wheat"
+            FontSize="24"
+            FontFamily="MaterialSymbols1"
+            TextColor="Black"
+            Text="&#xf02e;"
+            HorizontalOptions="Start"
+            IsVisible="{Binding IsAdmin}"/>
+            
+        <!--Logout Option-->
+        <Button
+                Margin="5"
+                BackgroundColor="Wheat"
+                Command="{Binding LogoutCommand}"
+                FontSize="24"
+                FontFamily="MaterialSymbols1"
+                TextColor="Black"
+                Text="&#xe9ba;"
+                HorizontalOptions="Start"/> 
+            
+        </HorizontalStackLayout>
+    </Shell.TitleView>
 
     <ShellContent
         Title="Home"
