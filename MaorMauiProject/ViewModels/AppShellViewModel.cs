@@ -1,4 +1,4 @@
-﻿using Android.Database;
+﻿
 using CommunityToolkit.Mvvm.ComponentModel;
 using MaorMauiProject.Views;
 using System;
@@ -20,7 +20,7 @@ namespace MaorMauiProject.ViewModels
         {
             (App.Current as App)!.CurrentUser = null;
             OnPropertyChanged(nameof(IsAdmin));
-            Application.Current.Windows[0].Page = new SignInPage();
+            Application.Current.Windows[0].Page = new NavigationPage(new SignInNew());
         }
     }
 }
