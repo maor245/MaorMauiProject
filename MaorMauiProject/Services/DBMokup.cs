@@ -10,13 +10,20 @@ namespace MaorMauiProject.Services
         private List<AppUser> _users = new List<AppUser>();
         public DBMokup()
         {
-            _users.Add(new AppUser { UserEmail = "admin@mail.com", UserPassword = "admin" });
-            _users.Add(new AppUser { UserEmail = "user 1@mail.com", UserPassword = "pass 1" });
-            _users.Add(new AppUser { UserEmail = "user 2@mail.com", UserPassword = "pass 2" });
+            _users.Add(new AppUser { UserEmail = "admin@mail.com", UserPassword = "123456", IsAdmin=true });
+            _users.Add(new AppUser { UserEmail = "user 1@mail.com", UserPassword = "123456" });
+            _users.Add(new AppUser { UserEmail = "user 2@mail.com", UserPassword = "123456" });
         }
         public bool IsExist(string uEmail, string uPass)
         {
             return _users.Any(u => u.UserEmail == uEmail && u.UserPassword == uPass);
+        }
+        public AppUser? GetUser(string userEmail)
+        {
+            return _users.FirstOrDefault(u => u.UserEmail == userEmail);
+        }
+        public void Insert(AppUser user){
+            _users.Add(user);
         }
     }
 }

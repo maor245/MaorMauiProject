@@ -8,5 +8,6 @@ public partial class SignInNew : ContentPage
 	{
 		InitializeComponent();
 		BindingContext = new SignInPageViewModel(this.Navigation);
+		
 	}
 }

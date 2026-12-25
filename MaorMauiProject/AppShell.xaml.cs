@@ -12,6 +12,8 @@ namespace MaorMauiProject
             BindingContext = new AppShellViewModel();
             Routing.RegisterRoute(nameof(MainPage), typeof(MainPage));
             Routing.RegisterRoute(nameof(AdminPage), typeof(AdminPage));
+            Routing.RegisterRoute(nameof(AccountPage), typeof(AccountPage));
+            
 
         }
     }

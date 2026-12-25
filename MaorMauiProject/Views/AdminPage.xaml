@@ -5,7 +5,7 @@
              Title="AdminPage">
     <VerticalStackLayout>
         <Label 
-            Text="Welcome to Admin Page!"
+            Text="Welcome to AdminPage!"
             VerticalOptions="Center" 
             HorizontalOptions="Center" />
     </VerticalStackLayout>

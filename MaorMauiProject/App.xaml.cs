@@ -7,8 +7,8 @@ namespace MaorMauiProject
 {
     public partial class App : Application
     {
-        public AppUser? CurrentUser { get; set; } = null;
-        public bool Debug { get; set; } = true; // Set to false for production
+        public AppUser? CurrentUser { get; set; }
+        public bool IsDebugMode { get; set; } = true; // Set to false for production
         public App()
         {
             InitializeComponent();

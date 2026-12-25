@@ -6,22 +6,37 @@
     xmlns:local="clr-namespace:MaorMauiProject.Views"
     Title="MaorMauiProject">
 
+    <ShellContent
+     Title="Home"
+     ContentTemplate="{DataTemplate local:MainPage}"
+     Route="MainPage" />
+
 
     <Shell.TitleView>
         <HorizontalStackLayout>
         
-        <!--IsAdmin Option-->
-        <Button
+        <!-- Home Option-->
+            <Button
             Margin="0,5,5,5"
             BackgroundColor="Wheat"
             FontSize="24"
-            FontFamily="MaterialSymbols1"
+            FontFamily="MaterialIcon"
             TextColor="Black"
-            Text="&#xf02e;"
-            HorizontalOptions="Start"
-            IsVisible="{Binding IsAdmin}"/>
-            
-        <!--Logout Option-->
+            Text="{Binding HomeIcon}"
+            HorizontalOptions="Start"/>
+
+            <!-- Account Option-->
+        <Button
+                 Margin="5"
+                 BackgroundColor="Wheat"
+                 FontSize="24"
+                 FontFamily="MaterialSymbols1"
+                 TextColor="Black"
+                 Text="{Binding AccountIcon}"
+                 HorizontalOptions="Start"
+                 Command="{Binding NavigateToAccountPageCommand}" />
+
+            <!-- IsAdmin Option-->
         <Button
                 Margin="5"
                 BackgroundColor="Wheat"
@@ -29,15 +44,23 @@
                 FontSize="24"
                 FontFamily="MaterialSymbols1"
                 TextColor="Black"
-                Text="&#xe9ba;"
-                HorizontalOptions="Start"/> 
+                Text="{Binding AdminIcon};"
+                HorizontalOptions="Start"/>
             
+            <!-- Logout Option-->
+        <Button
+                Margin="5"
+                BackgroundColor="Wheat"
+                Command="{Binding LogoutCommand}"
+                FontSize="24"
+                FontFamily="MaterialSymbols1"
+                TextColor="Black"
+                Text="{Binding ExitIcon}"
+                HorizontalOptions="Start"/>
+
         </HorizontalStackLayout>
     </Shell.TitleView>
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+   
 
 </Shell>

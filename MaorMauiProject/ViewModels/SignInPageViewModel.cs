@@ -11,6 +11,7 @@ namespace MaorMauiProject.ViewModels
     public class SignInPageViewModel : ObservableObject
     {
         private INavigation _navigation;
+        private string? _userName;
         public ICommand GoToSignUpCommand {  get; }
         public SignInPageViewModel(INavigation navigation)
         {
